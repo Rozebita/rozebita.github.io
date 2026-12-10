@@ -1,0 +1,1 @@
+self.__SSG_MANIFEST=new Set(["\u002Fcharacters\u002F[world]","\u002Fepisodes\u002F[world]","\u002Fepisodes\u002F[world]\u002F[episode]","\u002Fgallery\u002F[world]","\u002Fmusic\u002F[world]","\u002Fshop\u002F[id]"]);self.__SSG_MANIFEST_CB&&self.__SSG_MANIFEST_CB()
